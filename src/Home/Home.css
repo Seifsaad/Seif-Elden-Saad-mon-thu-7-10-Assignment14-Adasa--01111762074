@@ -1,0 +1,73 @@
+.bg-lightorange{
+    background-color: #24160B;
+
+}
+.border-orange{
+    border-color: #fa7a1f;
+}
+.text-lightorange{
+    color: #F66E14;
+}
+.fs-60{
+    font-size: 60px;
+}
+.square-1{
+    width: 120px;
+    height: 100px;
+    background-color: rgba(34, 34, 34, 0.616);
+    border-radius: 8px;
+    border: 2px solid rgba(68, 68, 68, 0.39);
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.section2{
+background: linear-gradient(90deg,rgba(10, 10, 10, 1) 0%, rgba(10, 10, 10, 1) 73%, rgb(37, 24, 18) 100%);    
+
+
+}
+.section2 .card{
+    background-color: rgba(34, 34, 34, 0.616);
+    border-radius: 8px;
+    border: 2px solid rgba(68, 68, 68, 0.39);
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.section2 .card .img-fluid{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+    
+
+}
+
+.section2 .card:hover .img-fluid{
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}
+.section2 .card:hover{
+    box-shadow: 0 0 10px #fa7a1f;
+    transition: all 0.3s ease-in-out;
+}
+.section2 .card h3{
+    color: white;
+    transition: all 0.3s ease-in-out;
+}
+.section2 .card:hover h3{
+    color: #fa7a1f;
+}
+.section2 .card i{
+    transition: all 0.3s ease-in-out;
+
+}
+.section2 .card:hover i{
+    transform: translateX(-5px);
+}
+.section3{
+    background-color: #111111;
+}
+

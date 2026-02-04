@@ -1,0 +1,10 @@
+button{
+    background: var(--main-color);
+}
+.bg-dark-90{
+    background-color: #161616;
+}
+.active{
+    background-color: orange;
+    color: var(--main-color);
+}
